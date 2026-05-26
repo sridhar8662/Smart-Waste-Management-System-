@@ -1,0 +1,14 @@
+{
+  "name": "iot-simulator",
+  "version": "1.0.0",
+  "description": "IoT waste bin simulator",
+  "main": "simulator.js",
+  "type": "module",
+  "scripts": {
+    "start": "node -r dotenv/config simulator.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "node-fetch": "^3.3.2"
+  }
+}
